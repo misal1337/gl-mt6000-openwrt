@@ -4,13 +4,13 @@
 
 Open-source firmware for the **GL.iNet Flint 2 (GL-MT6000)** home router: OpenWrt with a clean, familiar web interface. No GL.iNet software and no cloud services: the router contacts only what you turn on. Free, with updates from this page's releases.
 
-> 1.16 is the first release for this router. It is built from the same source as the Beryl 7 and Beryl AX firmware, but has not been run on a Flint 2 yet. Please report what you find under [Issues](../../issues).
+> 3.6 is the first release for this router. It is built from the same source as the Beryl 7 and Beryl AX firmware, but has not been run on a Flint 2 yet. Please report what you find under [Issues](../../issues).
 
 ## Features
 
 ### Internet
-- **Up to four Internet connections at once**: the WAN port, the WAN/LAN 1 port (both 2.5G), the Wi-Fi repeater and USB tethering or a 4G/5G modem. Put them in order with WAN Priority; when one fails, the next takes over
-- **WAN/LAN 1** is a LAN port at first; make it a second WAN in Settings > Internet > Gateway Ports, and back again
+- **Several Internet connections at once**: any of the six Ethernet ports, the Wi-Fi repeater and USB tethering or a 4G/5G modem. Put them in order with WAN Priority; when one fails, the next takes over
+- **Every port LAN or WAN**: the WAN port and LAN 1 (both 2.5G) and LAN 2 to 5 switch between LAN and WAN in Settings > Internet > Gateway Ports, and back again
 - **Hotel Wi-Fi repeater** with captive-portal login pages, shared with every device
 - **USB Ethernet adapters** become extra LAN ports when plugged in
 - **IPv6 Passthrough**, hardware NAT (PPPoE included), Smart Queues, Access Point and DMZ modes, Zapret Unblocking
