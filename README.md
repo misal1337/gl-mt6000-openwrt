@@ -1,6 +1,6 @@
 # NeoPhoenix for the Flint 2
 
-> **Flint 2 (GL-MT6000)** firmware. Other routers: [Beryl 7 (GL-MT3600BE)](https://github.com/misal1337/gl-mt3600be-openwrt), [Beryl AX (GL-MT3000)](https://github.com/misal1337/gl-mt3000-openwrt). The images are not interchangeable.
+> **Flint 2 (GL-MT6000)** firmware. NeoPhoenix for the other routers: [Beryl 7 (GL-MT3600BE)](https://github.com/misal1337/gl-mt3600be-openwrt), [Beryl AX (GL-MT3000)](https://github.com/misal1337/gl-mt3000-openwrt) and [Slate 7 Pro (GL-BE10000)](https://github.com/misal1337/gl-be10000-openwrt). The images are not interchangeable.
 
 Open-source firmware for the **GL.iNet Flint 2 (GL-MT6000)** home router: OpenWrt with a clean, familiar web interface. No GL.iNet software and no cloud services: the router contacts only what you turn on. Free, with updates from this page's releases.
 
