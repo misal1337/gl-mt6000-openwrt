@@ -4,7 +4,7 @@
 
 Open-source firmware for the **GL.iNet Flint 2 (GL-MT6000)** home router: OpenWrt with a clean, familiar web interface. No GL.iNet software and no cloud services: the router contacts only what you turn on. Free, with updates from this page's releases.
 
-> NeoPhoenix for the Flint 2 is new (since 3.6). It is built from the same source as the Beryl 7 and Beryl AX firmware, but has not been run on a Flint 2 yet. Please report what you find under [Issues](../../issues).
+> NeoPhoenix for the Flint 2 is new (since 3.6). It is built from the same source as the Beryl 7 and Beryl AX firmware. A first user reports that it works well on their Flint 2; it has not been tested widely yet. Please report what you find under [Issues](../../issues).
 
 ## Features
 
